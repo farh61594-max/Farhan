@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year Sadaf ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+min-height:100vh;
+font-family:Georgia,serif;
+background:linear-gradient(135deg,#25001f,#8b164d,#ed628e);
+color:white;
+text-align:center;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:20px;
+}
+.card{
+width:100%;
+max-width:430px;
+padding:35px 20px;
+border:1px solid #ffffff70;
+border-radius:25px;
+background:#ffffff18;
+box-shadow:0 10px 40px #0005;
+}
+h1{font-size:36px;color:#ffe1eb}
+.heart{font-size:65px;animation:beat 1s infinite}
+p{font-size:18px;line-height:1.8}
+button{
+background:#ffcadb;
+color:#790c42;
+border:0;
+border-radius:30px;
+padding:14px 25px;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+}
+#surprise{display:none;margin-top:25px}
+@keyframes beat{
+50%{transform:scale(1.2)}
+}
+</style>
+</head>
+
+<body>
+<div class="card">
+<div class="heart">❤️</div>
+
+<h1>Happy New Year 2027</h1>
+<h2>Dear Sadaf 🌹</h2>
+
+<p>
+Naya saal mubarak ho Sadaf!
+<br>
+Meri dua hai ke tumhari zindagi
+khushiyon, kamyabi aur muskurahaton
+se bhar jaye.
+<br><br>
+Tum meri zindagi ka ek bohat
+khaas hissa ho.
+<br>
+May Allah always keep you happy.
+❤️
+</p>
+
+<button onclick="showWish()">
+🎁 Open Your Surprise
+</button>
+
+<div id="surprise">
+<h2>🌹 A Special Message 🌹</h2>
+<p>
+Sadaf, naye saal ki meri sab se
+pyari wish tumhari khushi hai.
+<br><br>
+Har naya din tumhare liye
+nayi umeed aur khushiyan lekar aaye.
+<br><br>
+Stay happy and keep smiling!
+<br>
+❤️ From Farhan ❤️
+</p>
+</div>
+</div>
+
+<script>
+function showWish(){
+document.getElementById("surprise").style.display="block";
+}
+</script>
+</body>
+</html>
