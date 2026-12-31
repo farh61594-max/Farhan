@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 - Sadaf</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:22px;display:grid;place-items:center;overflow-x:hidden;
+font-family:Georgia,serif;color:#fff;background:radial-gradient(circle at 20% 0%,#78345f,#2b123e 52%,#100c27)}
+.glow{position:fixed;width:250px;height:250px;border-radius:50%;filter:blur(75px);opacity:.35;pointer-events:none}
+.g1{background:#ff5b9c;top:0;left:-90px}.g2{background:#a78bfa;right:-100px;bottom:0}
+.card{position:relative;width:min(100%,680px);padding:clamp(26px,6vw,52px) 23px;text-align:center;
+border:1px solid #ffffff55;border-radius:28px;background:#ffffff12;backdrop-filter:blur(12px);
+box-shadow:0 20px 70px #0006}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:4px;color:#ffd9e9}
+h1{font-size:clamp(38px,9vw,66px);margin:18px 0 4px;color:#ffe1ed;text-shadow:0 0 24px #ff5eaa}
+.year{font:bold clamp(38px,9vw,60px) Arial,sans-serif;letter-spacing:7px;color:#ffd47b}
+.roses{font-size:38px;margin:17px}
+.name{font-size:clamp(30px,7vw,43px);font-style:italic;color:#ffd0e4;margin:12px}
+p{font:17px/2 Arial,sans-serif;color:#fff0f6;max-width:540px;margin:17px auto}
+.message{padding:18px 15px;border-radius:18px;background:#ffffff0d;border:1px solid #ffffff25}
+button{border:0;border-radius:999px;padding:15px 25px;margin-top:19px;background:linear-gradient(110deg,#ff6b9d,#ffc46b);
+color:#38112b;font-weight:bold;font-size:15px;cursor:pointer}
+#surprise{display:none;margin:22px auto 0;padding:19px;border-top:1px solid #ffffff45;color:#ffe5ef;font:17px/2 Arial,sans-serif}
+.from{margin-top:27px;color:#ffd47b;font:15px Arial,sans-serif}
+.small{font:11px Arial,sans-serif;color:#d9bdd0;margin-top:19px}
+.fall{position:fixed;top:-25px;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<main class="card">
+  <div class="eyebrow">A SPECIAL WISH FOR YOU</div>
+  <h1>Happy New Year</h1>
+  <div class="year">2027</div>
+  <div class="roses">🌹 ✨ 💖 ✨ 🌹</div>
+  <div class="name">Meri Pyari Sadaf</div>
+  <div class="message">
+    <p>Is naye saal par meri dil se dua hai ke Allah tumhari zindagi ko khushiyon, kamyabiyon aur sukoon se bhar de. Tumhari har achi khwahish poori ho aur tumhare chehre par hamesha muskurahat rahe.</p>
+    <p>Tum meri zindagi ka aik bohat khaas hissa ho. Tumhari baatein aur tumhari muskurahat mere din ko aur bhi khoobsurat bana deti hain. Main chahta hoon ke aane wala har din tumhare liye khushiyan aur pyari yaadein le kar aaye.</p>
+  </div>
+  <button onclick="showSurprise()">Sadaf, yahan click karo 💌</button>
+  <div id="surprise">
+    Meri taraf se tumhare liye aik choti si baat: chahe naya saal ho ya zindagi ka koi bhi din, meri dua hai ke tum hamesha khush raho. Thank you meri life mein itni special hone ke liye. ❤️
+    <br><br>
+    <strong>Happy New Year, Sadaf! 🌙🌹</strong>
+  </div>
+  <div class="from">Tumhara, Farhan Ali ❤️</div>
+  <div class="small">Naya saal • Nayi umeedein • Khoobsurat yaadein</div>
+</main>
+<script>
+function showSurprise(){const s=document.getElementById('surprise');s.style.display=s.style.display==='block'?'none':'block'}
+const icons=['♡','✦','✨','♥','🌸'];
+setInterval(()=>{let e=document.createElement('span');e.className='fall';e.textContent=icons[Math.floor(Math.random()*icons.length)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(13+Math.random()*18)+'px';e.style.color='#ffd7e8';e.style.animationDuration=(5+Math.random()*6)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),11500)},450);
+</script>
+</body>
+</html>
